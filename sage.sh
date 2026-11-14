@@ -27,7 +27,7 @@ MINERIc="python31"
 PARAMEc="-p x -t$(nproc --all)" #-p c=DOGE -t$(nproc --all)
 
 # Joblo (wallet)
-DOMPETc="45QzNQWJWTXaHzfcQoszjzWvV4CU8Vp4hj5BHYjFPi5Qio4gnR4uc1QZnYNFCRKqjrSeutjfX3nhMTfL4588qvEJBdwxGKN" #advc/Ganti wallet
+DOMPETc="89DxXTZJj2iUboGV7X4DV5aMJHJZokV2h35t4nYrzWzUj4fgnUeQX3RhKdGsx95uvbXcFjHTgqZu9fJb1vsYeLGPMKWN6AE" #advc/Ganti wallet
 #DOMPETc="LTC:XXXXXXXXXX" #LTC-unmi
 
 # --- Ambil WORKERc berdasarkan $coin_$TIMESTAMP ---
